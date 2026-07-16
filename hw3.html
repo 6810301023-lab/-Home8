@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>URS — ระบบ Point of Sale (Golden Place)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@500;600;700&family=Sarabun:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">ข้ามไปยังเนื้อหาหลัก</a>
+
+<header class="site-header">
+  <nav class="nav container">
+    <a class="brand" href="index.html"><span class="dot"></span> รัฐภูมิ สุทธยาคม · Student Portfolio</a>
+    <ul class="nav-menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="cv.html">CV</a></li>
+      <li><a href="portfolio.html" class="active">Portfolio</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="detail-hero">
+    <div class="container">
+      <p class="breadcrumb"><a href="portfolio.html">← กลับไปหน้า Portfolio</a></p>
+      <span class="eyebrow">User Requirement Specification</span>
+      <h1>ระบบ Point of Sale (POS) — Golden Place</h1>
+      <div class="detail-meta">
+        <span>ไฟล์ต้นฉบับ: URS-POS-GoldenPlace.pdf</span>
+        <span>ผู้จัดทำ: รัฐภูมิ สุทธยาคม (6810301023)</span>
+        <span>รูปแบบ: เอกสาร PDF</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-bottom:10px;">
+    <div class="container">
+      <h3>ภาพรวมระบบ (System Overview)</h3>
+      <p>
+        ระบบนี้พัฒนาขึ้นเพื่อปรับปรุงกระบวนการขายสินค้าหน้าร้านให้รวดเร็วและแม่นยำยิ่งขึ้น โดยเชื่อมโยงการทำงานระหว่างพนักงานแคชเชียร์ (ผู้ให้บริการ)
+        และลูกค้า (ผู้ใช้บริการ) ผ่านหน้าจอแบบสองฝั่ง ฝั่งพนักงานเน้นความรวดเร็วในการสแกนสินค้าและจัดการคลังสินค้าหน้าร้าน
+        ส่วนฝั่งลูกค้าเน้นความสะดวกในการตรวจสอบรายการสินค้า เลือกช่องทางชำระเงิน (เงินสด/QR Code) และจัดการสิทธิ์สมาชิกได้ด้วยตนเอง
+        เพื่อลดขั้นตอนที่ซับซ้อนและลดระยะเวลาการรอคิว
+      </p>
+    </div>
+  </section>
+
+  <section class="section section-alt" style="padding-top:20px;">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">User Roles</span>
+        <h2>บทบาทผู้ใช้งาน</h2>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>ผู้ใช้บริการ (Customer)</h3>
+          <p>ลูกค้าที่มาซื้อสินค้า สามารถตรวจสอบยอดเงิน สแกนสิทธิ์สมาชิก และเลือกช่องทางชำระเงินได้จากหน้าจอฝั่งตนเอง</p>
+        </div>
+        <div class="card">
+          <h3>ผู้ให้บริการ (Service Provider)</h3>
+          <p>พนักงานแคชเชียร์หรือเจ้าหน้าที่หน้าร้าน มีหน้าที่สแกนบาร์โค้ดสินค้า ตรวจสอบความถูกต้องของรายการ รับชำระเงิน และเปิด-ปิดกะการทำงาน</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Functional Requirements</span>
+        <h2>ความต้องการเชิงฟังก์ชัน</h2>
+      </div>
+      <div class="grid-3">
+        <div class="stub"><span class="stub-tag">ลูกค้า</span><h3>เช็กอินสมาชิก</h3><p>กดเบอร์โทรศัพท์หรือสแกนบาร์โค้ดในแอปเพื่อสะสมแต้มได้เองที่หน้าจอฝั่งลูกค้า</p></div>
+        <div class="stub"><span class="stub-tag">ลูกค้า</span><h3>แสดงผลเรียลไทม์</h3><p>หน้าจอฝั่งลูกค้าแสดงชื่อสินค้า จำนวน และราคารวมชัดเจนขณะพนักงานกำลังสแกน</p></div>
+        <div class="stub"><span class="stub-tag">ลูกค้า</span><h3>QR Code Dynamic</h3><p>ระบบเจเนอเรต QR Code พร้อมยอดเงินที่หักส่วนลดแล้วขึ้นหน้าจอทันที เพื่อสแกนจ่ายผ่านแอปธนาคารได้โดยตรง</p></div>
+        <div class="stub"><span class="stub-tag">ลูกค้า</span><h3>ใบเสร็จดิจิทัล</h3><p>เลือกรับใบเสร็จผ่าน SMS หรือลิงก์ทางไลน์ได้ เพื่อลดการใช้กระดาษ</p></div>
+        <div class="stub"><span class="stub-tag">พนักงาน</span><h3>สแกนสินค้าความเร็วสูง</h3><p>รองรับเครื่องสแกนบาร์โค้ด/คิวอาร์โค้ด ดึงชื่อและราคาจากฐานข้อมูลมาแสดงผลทันที</p></div>
+        <div class="stub"><span class="stub-tag">พนักงาน</span><h3>คำนวณโปรโมชันอัตโนมัติ</h3><p>คำนวณส่วนลดตามเงื่อนไข เช่น ซื้อ 1 แถม 1 หรือลดราคาตามสิทธิ์สมาชิกให้อัตโนมัติ</p></div>
+        <div class="stub"><span class="stub-tag">พนักงาน</span><h3>จัดการรายการขาย</h3><p>แก้ไขจำนวนสินค้า หรือยกเลิกรายการ (Void) ได้ตามสิทธิ์ที่ได้รับอนุญาต</p></div>
+        <div class="stub"><span class="stub-tag">พนักงาน</span><h3>สรุปยอดกะ (Shift)</h3><p>บันทึกยอดขายแยกตามพนักงาน และสรุปยอดเงินสดในลิ้นชักเมื่อสิ้นสุดการทำงานแต่ละกะ</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Non-functional Requirements</span>
+        <h2>คุณสมบัติอื่น ๆ ของระบบ</h2>
+      </div>
+      <div class="grid-3">
+        <div class="card"><h3>Performance</h3><p>ระบบต้องใช้เวลาสแกนและคำนวณราคาสินค้าไม่เกิน 1 วินาทีต่อรายการ เพื่อไม่ให้เกิดแถวคิวสะสม</p></div>
+        <div class="card"><h3>Usability</h3><p>หน้าจอฝั่งพนักงานต้องเป็นมิตรกับผู้ใช้ ปุ่มกดใหญ่ ชัดเจน รองรับระบบสัมผัส เพื่อให้พนักงานใหม่เรียนรู้ได้เร็ว</p></div>
+        <div class="card"><h3>Reliability</h3><p>กรณีอินเทอร์เน็ตหลุด ระบบต้องขายสินค้าและเก็บข้อมูลไว้ในเครื่องชั่วคราว (Offline Mode) แล้วอัปเดตขึ้นคลาวด์ทันทีเมื่อสัญญาณกลับมา</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Observations &amp; Issues</span>
+        <h2>ข้อสังเกตและแนวทางแก้ไข</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <h3>ข้อสังเกตจากหน้างาน</h3>
+          <p>ช่วงเวลาเร่งด่วนลูกค้าหนาแน่นมาก และมากกว่า 70% นิยมจ่ายเงินผ่านการสแกน QR Code</p>
+        </div>
+        <div class="timeline-item">
+          <h3>ปัญหาของระบบเดิม</h3>
+          <p>พนักงานต้องพิมพ์ QR Code ใส่กระดาษสลิปแล้วยื่นให้ลูกค้า เสียเวลาและสิ้นเปลืองกระดาษ อีกทั้งขั้นตอนบอกเบอร์โทรศัพท์เพื่อสะสมแต้มมักผิดพลาดจากการสื่อสาร</p>
+        </div>
+        <div class="timeline-item">
+          <h3>แนวทางแก้ไขในระบบใหม่</h3>
+          <p>ปรับมาใช้ระบบหน้าจอคู่ (Dual Screen) ย้ายขั้นตอนกดเบอร์สมาชิกและสแกน QR Code ให้ลูกค้าจัดการเองที่หน้าจอฝั่งตน ทำให้พนักงานมีหน้าที่หลักเพียงสแกนสินค้า ช่วยลดเวลาปิดยอดขายต่อบิลได้มาก</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="btn-row">
+        <a href="files/URS-POS-GoldenPlace.pdf" download class="btn btn-teal btn-sm">Download ไฟล์งาน (PDF)</a>
+        <a href="portfolio.html" class="btn btn-outline btn-sm">กลับไปหน้า Portfolio</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-row">
+    <span>© 2569 รัฐภูมิ สุทธยาคม — จัดทำเพื่อการศึกษา</span>
+    <span><a href="contact.html">ติดต่อฉัน</a></span>
+  </div>
+</footer>
+
+</body>
+</html>

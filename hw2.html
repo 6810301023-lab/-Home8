@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HW 03 — ทบทวนความรู้ SDLC และ SRS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@500;600;700&family=Sarabun:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">ข้ามไปยังเนื้อหาหลัก</a>
+
+<header class="site-header">
+  <nav class="nav container">
+    <a class="brand" href="index.html"><span class="dot"></span> รัฐภูมิ สุทธยาคม · Student Portfolio</a>
+    <ul class="nav-menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="cv.html">CV</a></li>
+      <li><a href="portfolio.html" class="active">Portfolio</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="detail-hero">
+    <div class="container">
+      <p class="breadcrumb"><a href="portfolio.html">← กลับไปหน้า Portfolio</a></p>
+      <span class="eyebrow">Homework 03</span>
+      <h1>ทบทวนความรู้ SDLC และ SRS</h1>
+      <div class="detail-meta">
+        <span>ไฟล์ต้นฉบับ: Homework_3.md</span>
+        <span>ผู้จัดทำ: รัฐภูมิ สุทธยาคม (6810301023)</span>
+        <span>รูปแบบ: เอกสาร Markdown</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-bottom:10px;">
+    <div class="container">
+      <h3>รายละเอียดโจทย์</h3>
+      <p>
+        ทบทวนและสรุปแนวคิดพื้นฐานที่สำคัญของการพัฒนาซอฟต์แวร์ 2 หัวข้อหลัก ได้แก่ วงจรชีวิตการพัฒนาซอฟต์แวร์ (SDLC)
+        และเอกสารข้อกำหนดความต้องการซอฟต์แวร์ (SRS) เพื่อสร้างความเข้าใจพื้นฐานก่อนเริ่มออกแบบและพัฒนาระบบจริง
+      </p>
+    </div>
+  </section>
+
+  <section class="section section-alt" style="padding-top:20px;">
+    <div class="container grid-2">
+      <div>
+        <div class="section-head">
+          <span class="eyebrow">ส่วนที่ 1</span>
+          <h2>SDLC</h2>
+        </div>
+        <div class="card" style="margin-bottom:18px;">
+          <h3>1. ความหมายของ SDLC</h3>
+          <p>วงจรชีวิตการพัฒนาซอฟต์แวร์ คือกระบวนการทำงานที่เป็นระบบและมีขั้นตอนชัดเจนในการสร้าง ปรับปรุง และดูแลรักษาซอฟต์แวร์ เปรียบเสมือนแผนที่นำทางที่ช่วยให้ทีมพัฒนาดำเนินงานได้อย่างมีทิศทาง</p>
+        </div>
+        <div class="card" style="margin-bottom:18px;">
+          <h3>2. ขั้นตอนของ SDLC</h3>
+          <p>ประกอบด้วย 6 ขั้นตอนหลัก: การวางแผน (Planning) เพื่อกำหนดขอบเขตและประเมินความเป็นไปได้ → การวิเคราะห์ (Analysis) เพื่อรวบรวมความต้องการจากผู้ใช้ → การออกแบบ (Design) โครงสร้างและหน้าตาระบบ → การพัฒนา (Implementation) หรือการเขียนโค้ด → การทดสอบ (Testing) เพื่อหาและแก้ไขข้อผิดพลาด → การบำรุงรักษา (Maintenance) เพื่อดูแลและอัปเดตระบบหลังใช้งานจริง</p>
+        </div>
+      </div>
+      <figure class="shot">
+        <img src="images/sdlc-waterfall.svg" alt="แผนภาพขั้นตอน SDLC แบบ Waterfall 6 ขั้นตอน">
+        <figcaption>ภาพประกอบขั้นตอน SDLC (Planning → Maintenance)</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container grid-2">
+      <figure class="shot">
+        <img src="images/agile-cycle.svg" alt="แผนภาพวงจร Agile Sprint">
+        <figcaption>ภาพประกอบวงจรการทำงานแบบ Agile Sprint</figcaption>
+      </figure>
+      <div>
+        <div class="card" style="margin-bottom:18px;">
+          <h3>3. Waterfall Model</h3>
+          <p>แนวคิดการพัฒนาซอฟต์แวร์แบบดั้งเดิม ทำงานเป็นขั้นบันไดตามลำดับ ต้องทำแต่ละขั้นตอนให้เสร็จสมบูรณ์ 100% ก่อนจึงย้ายไปขั้นถัดไปได้ เหมาะกับโครงการที่ความต้องการนิ่งและชัดเจน แต่ขาดความยืดหยุ่น</p>
+        </div>
+        <div class="card">
+          <h3>4. Agile Model</h3>
+          <p>แนวคิดสมัยใหม่ที่ออกแบบมาลบจุดอ่อนของ Waterfall เน้นความยืดหยุ่นและการทำงานร่วมกันอย่างใกล้ชิด แบ่งโครงการใหญ่เป็นรอบทำงานสั้น ๆ เพื่อส่งมอบฟีเจอร์เล็ก ๆ ที่ใช้งานได้จริง ช่วยรับมือกับความต้องการที่เปลี่ยนแปลงได้ดีและลดความเสี่ยงที่ซอฟต์แวร์จะไม่ตรงใจผู้ใช้</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="card">
+        <h3>5. ความสำคัญของ SDLC ในการพัฒนาซอฟต์แวร์</h3>
+        <p>ช่วยลดความเสี่ยงที่โครงการจะล้มเหลวหรือทำงานไม่ทัน การมีขั้นตอนมาตรฐานช่วยให้ทีมงานเข้าใจบทบาทหน้าที่ของตนเองดีขึ้น มีการควบคุมคุณภาพในทุกเฟส และช่วยประเมินทรัพยากร งบประมาณ และระยะเวลาได้แม่นยำ หากไม่มี SDLC การพัฒนาซอฟต์แวร์มักสะเปะสะปะ เกิดปัญหาโค้ดบานปลาย และส่งงานไม่ได้ตามที่ตกลง</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">ส่วนที่ 2</span>
+        <h2>SRS</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <h3>6. ความหมายของ SRS</h3>
+          <p>เอกสารข้อกำหนดความต้องการทางซอฟต์แวร์ ทำหน้าที่เป็นพิมพ์เขียวอย่างเป็นทางการในการสร้างระบบ รวบรวมรายละเอียดว่าซอฟต์แวร์ต้องทำอะไร มีคุณสมบัติอย่างไร และมีข้อจำกัดอะไรบ้าง เป็น "ข้อตกลงร่วมกัน" ระหว่างลูกค้าและทีมพัฒนา เพื่อให้เข้าใจตรงกันก่อนเริ่มเขียนโค้ดจริง ลดความผิดพลาดและเวลาที่ต้องแก้งาน</p>
+        </div>
+        <div class="timeline-item">
+          <h3>7. โครงสร้างของเอกสาร SRS</h3>
+          <p>อ้างอิงตามมาตรฐาน IEEE 830 แบ่งเป็น 3 ส่วนหลัก: บทนำ (Introduction) อธิบายวัตถุประสงค์และขอบเขต, คำอธิบายภาพรวม (Overall Description) ให้ภาพกว้างของฟังก์ชัน ข้อจำกัด และผู้ใช้งาน, และข้อกำหนดเฉพาะ (Specific Requirements) ซึ่งเป็นเนื้อหาเชิงเทคนิคที่ละเอียดที่สุด</p>
+        </div>
+        <div class="timeline-item">
+          <h3>8. Functional Requirements</h3>
+          <p>ข้อกำหนดที่ระบุว่าระบบ "ต้องทำอะไรบ้าง" เป็นฟังก์ชันหรือฟีเจอร์หลักที่ผู้ใช้มองเห็นและสั่งการได้ เช่น ตรวจสอบสิทธิ์การเข้าสู่ระบบด้วยรหัสผ่าน คำนวณภาษีมูลค่าเพิ่มอัตโนมัติ หรือส่งอีเมลยืนยันคำสั่งซื้อภายใน 1 นาที</p>
+        </div>
+        <div class="timeline-item">
+          <h3>9. Non-functional Requirements</h3>
+          <p>ข้อกำหนดด้านคุณภาพหรือคุณลักษณะทางเทคนิคที่ระบุว่าระบบ "ต้องทำงานอย่างไร" เพื่อให้มีประสิทธิภาพ ปลอดภัย และน่าเชื่อถือ เช่น รองรับผู้ใช้งานพร้อมกัน 5,000 คน หน้าเว็บโหลดเสร็จภายใน 2 วินาที หรือเข้ารหัสข้อมูลส่วนบุคคลตามมาตรฐานความปลอดภัย</p>
+        </div>
+        <div class="timeline-item">
+          <h3>10. ความสำคัญของ SRS ในโครงการซอฟต์แวร์</h3>
+          <p>เป็นหัวใจสำคัญที่กำหนดทิศทางความสำเร็จของโครงการ เปลี่ยนความต้องการที่คลุมเครือของลูกค้าให้เป็นข้อกำหนดทางเทคนิคที่ชัดเจน ช่วยให้โปรแกรมเมอร์เขียนโค้ดและทีมทดสอบสร้าง Test Case ได้ตรงจุด และเป็นเครื่องมือควบคุมขอบเขตงานไม่ให้บานปลาย</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="btn-row">
+        <a href="files/Homework_3.md" download class="btn btn-teal btn-sm">Download ไฟล์งาน</a>
+        <a href="portfolio.html" class="btn btn-outline btn-sm">กลับไปหน้า Portfolio</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-row">
+    <span>© 2569 รัฐภูมิ สุทธยาคม — จัดทำเพื่อการศึกษา</span>
+    <span><a href="contact.html">ติดต่อฉัน</a></span>
+  </div>
+</footer>
+
+</body>
+</html>

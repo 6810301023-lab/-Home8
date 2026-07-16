@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HW 06 — UML Diagrams: ระบบอีคอมเมิร์ซ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@500;600;700&family=Sarabun:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">ข้ามไปยังเนื้อหาหลัก</a>
+
+<header class="site-header">
+  <nav class="nav container">
+    <a class="brand" href="index.html"><span class="dot"></span> รัฐภูมิ สุทธยาคม · Student Portfolio</a>
+    <ul class="nav-menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="cv.html">CV</a></li>
+      <li><a href="portfolio.html" class="active">Portfolio</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="detail-hero">
+    <div class="container">
+      <p class="breadcrumb"><a href="portfolio.html">← กลับไปหน้า Portfolio</a></p>
+      <span class="eyebrow">Homework 06</span>
+      <h1>UML Diagrams สำหรับระบบอีคอมเมิร์ซ (E-Commerce)</h1>
+      <div class="detail-meta">
+        <span>ไฟล์ต้นฉบับ: Homework_6.md</span>
+        <span>ผู้จัดทำ: รัฐภูมิ สุทธยาคม (6810301023)</span>
+        <span>รูปแบบ: เอกสาร Markdown</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-bottom:20px;">
+    <div class="container">
+      <h3>รายละเอียดโจทย์</h3>
+      <p>
+        ออกแบบชุด UML Diagram เพื่ออธิบายโครงสร้างและพฤติกรรมของระบบสั่งซื้อสินค้าออนไลน์ (E-Commerce)
+        ตั้งแต่มุมมองความต้องการของผู้ใช้ โครงสร้างข้อมูล ลำดับการทำงาน ไปจนถึงการติดตั้งระบบจริงบนเซิร์ฟเวอร์
+        แบ่งออกเป็น Diagram หลัก 7 แบบ และ Diagram เพิ่มเติมอีก 6 แบบ รวมทั้งหมด 13 แบบ
+      </p>
+    </div>
+  </section>
+
+  <section class="section section-alt" style="padding-top:30px;">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Core Diagrams</span>
+        <h2>Diagram หลัก (7 แบบ)</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <h3>1. Use Case Diagram — ระบบสั่งซื้อสินค้าออนไลน์ (E-Commerce)</h3>
+          <p>รวบรวมความต้องการของระบบในภาพรวม แสดงให้เห็นว่าระบบมีฟังก์ชันอะไรบ้าง และมีใคร (Actor) เข้ามาเกี่ยวข้องกับฟังก์ชันนั้น ๆ บ้าง เช่น ลูกค้าทำการสั่งซื้อสินค้า หรือแอดมินจัดการสต็อก ใช้ในขั้นตอนการวิเคราะห์ระบบ (System Analysis) เพื่อสรุปขอบเขตของงานให้ชัดเจนก่อนเริ่มเขียนโปรแกรม</p>
+        </div>
+        <div class="timeline-item">
+          <h3>2. Class Diagram — ระบบจัดการคำสั่งซื้อ (Order Management)</h3>
+          <p>ใช้ออกแบบโครงสร้างข้อมูลแบบเชิงวัตถุ (OOP) แสดงคลาสต่าง ๆ ที่ต้องสร้างขึ้นในระบบ คุณลักษณะของคลาส (Attributes) และฟังก์ชันการทำงาน (Methods) รวมถึงความสัมพันธ์ระหว่างคลาส ใช้ในขั้นตอนการออกแบบระบบ (System Design) เพื่อเป็นโครงสร้างพื้นฐานให้โปรแกรมเมอร์นำไปเขียนโค้ดต่อได้ง่ายขึ้น</p>
+        </div>
+        <div class="timeline-item">
+          <h3>3. Sequence Diagram — ขั้นตอนการเข้าสู่ระบบ (Login System)</h3>
+          <p>แสดงลำดับขั้นตอนการทำงานและการส่งข้อมูลโต้ตอบกันระหว่าง Object ต่าง ๆ โดยเรียงตามลำดับเวลา เช่น เมื่อผู้ใช้กรอกรหัสผ่าน ระบบจะส่งข้อมูลไปเช็กที่ฐานข้อมูล และส่งผลลัพธ์กลับมา ใช้ในขั้นตอนการออกแบบระบบเพื่อลงรายละเอียดการทำงานของแต่ละฟังก์ชันให้เห็นภาพชัดเจน</p>
+        </div>
+        <div class="timeline-item">
+          <h3>4. Activity Diagram — ขั้นตอนการชำระเงิน (Payment Process)</h3>
+          <p>แสดงขั้นตอนการไหลของงาน (Workflow) ของกระบวนการใดกระบวนการหนึ่งในระบบ คล้ายกับการเขียน Flowchart เพื่อให้เห็นจุดเริ่มต้น การตัดสินใจเงื่อนไขต่าง ๆ และจุดสิ้นสุดของกิจกรรม นิยมใช้ในขั้นตอนการวิเคราะห์ความต้องการ (Requirements Analysis) และการออกแบบระบบ เพื่ออธิบายขั้นตอนธุรกิจให้เข้าใจง่าย</p>
+        </div>
+        <div class="timeline-item">
+          <h3>5. State Machine Diagram — สถานะของคำสั่งซื้อ (Order Lifecycle)</h3>
+          <p>ใช้สำหรับแสดงสถานะที่เปลี่ยนไปของวัตถุใดวัตถุหนึ่งตามเงื่อนไขหรือเหตุการณ์ที่เกิดขึ้น เช่น วัตถุ "ใบสั่งซื้อ" จะเปลี่ยนสถานะจาก "รอชำระเงิน" เป็น "ชำระเงินแล้ว" และ "จัดส่งแล้ว" ตามลำดับ ใช้ในขั้นตอนการออกแบบระบบกับวัตถุในระบบที่มีวงจรชีวิตหรือสถานะที่ซับซ้อน</p>
+        </div>
+        <div class="timeline-item">
+          <h3>6. Component Diagram — สถาปัตยกรรมระบบเว็บอีคอมเมิร์ซ (Web Application Architecture)</h3>
+          <p>แสดงโครงสร้างในระดับซอฟต์แวร์ โดยจะแบ่งการออกแบบเป็นโมดูลย่อย ๆ หรือชิ้นส่วนคอมโพเนนต์ต่าง ๆ เช่น ส่วนหน้าบ้าน (Frontend) ระบบจัดการหลังบ้าน (API) และฐานข้อมูล (Database) รวมถึงตัวเชื่อมต่อระหว่างกัน ใช้ในขั้นตอนการออกแบบสถาปัตยกรรม (Architecture Design) เพื่อจัดการภาพรวมของระบบซอฟต์แวร์</p>
+        </div>
+        <div class="timeline-item">
+          <h3>7. Deployment Diagram — การติดตั้งระบบบนคลาวด์เซิร์ฟเวอร์ (Cloud Deployment)</h3>
+          <p>แสดงโครงสร้างในส่วนของฮาร์ดแวร์และการติดตั้งใช้งานจริง โดยจะระบุว่าซอฟต์แวร์แต่ละส่วนจะถูกนำไปรันบนอุปกรณ์หรือเซิร์ฟเวอร์ใด (Nodes) และเชื่อมต่อกันผ่านเครือข่ายแบบไหน ใช้ในขั้นตอนการติดตั้งและส่งมอบระบบ (Deployment Phase) เพื่อวางแผนโครงสร้างพื้นฐานไอที</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:44px;">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Additional Diagrams</span>
+        <h2>Diagram เพิ่มเติม (6 แบบ)</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <h3>8. Object Diagram — ตัวอย่างข้อมูลในตะกร้าสินค้า (Shopping Cart Instance)</h3>
+          <p>แสดงภาพจำลองของ Object ที่เกิดขึ้นจริง ณ เวลาใดเวลาหนึ่ง โดยจะระบุค่าข้อมูลตัวอย่างลงไปด้วย เพื่อช่วยอธิบายโครงสร้างความสัมพันธ์ให้เห็นภาพชัดเจนขึ้น (คล้าย Class Diagram แต่ใส่ข้อมูลสมมติเข้าไป) ใช้ในขั้นตอนการออกแบบและตรวจสอบระบบ (Design &amp; Testing) เพื่อรีเช็กความถูกต้องของโมเดล</p>
+        </div>
+        <div class="timeline-item">
+          <h3>9. Package Diagram — การจัดหมวดหมู่ระบบอีคอมเมิร์ซ (System Packages)</h3>
+          <p>ใช้สำหรับจัดกลุ่มขององค์ประกอบต่าง ๆ ในระบบ (เช่น คลาส หรือยูสเคส) ที่มีความเกี่ยวข้องกันให้มารวมอยู่ด้วยกันในรูปแบบของโฟลเดอร์ เพื่อให้ระบบขนาดใหญ่ดูไม่ซับซ้อน ใช้ในขั้นตอนการออกแบบโครงสร้างสถาปัตยกรรม (Architecture Design) เพื่อควบคุมและลดความซับซ้อนของโค้ด</p>
+        </div>
+        <div class="timeline-item">
+          <h3>10. Communication Diagram — การตรวจสอบสิทธิ์ผู้ใช้งาน (User Authentication)</h3>
+          <p>ทำหน้าที่คล้ายกับ Sequence Diagram คือแสดงการส่งข้อมูลโต้ตอบกันระหว่างวัตถุ แต่จะเน้นไปที่ความสัมพันธ์เชิงโครงสร้างและการเชื่อมต่อของวัตถุเป็นหลัก โดยใส่ตัวเลขกำกับเพื่อบอกลำดับการทำงาน ใช้ในขั้นตอนการออกแบบระบบ (System Design) เพื่อเน้นดูการเชื่อมโยงของวัตถุมากกว่าเรื่องของเวลา</p>
+        </div>
+        <div class="timeline-item">
+          <h3>11. Interaction Overview Diagram — ภาพรวมขั้นตอนการสั่งซื้อสินค้า (Order Overview)</h3>
+          <p>เป็นการผสมผสานระหว่าง Activity Diagram และ Sequence Diagram เข้าด้วยกัน โดยจะใช้โครงสร้างแบบ Flowchart ในการแสดงภาพรวม แต่ในแต่ละกล่องกิจกรรมจะใส่ขั้นตอนการโต้ตอบย่อย ๆ ไว้ข้างใน ใช้ในขั้นตอนการออกแบบระบบสำหรับอธิบายกระบวนการใหญ่ที่มีความซับซ้อนสูง</p>
+        </div>
+        <div class="timeline-item">
+          <h3>12. Timing Diagram — เวลาในการเชื่อมต่อระบบชำระเงิน (Payment Gateway Timeout)</h3>
+          <p>ใช้แสดงการเปลี่ยนสถานะของวัตถุ โดยให้ความสำคัญกับ "เงื่อนไขด้านเวลา" เป็นหลัก เพื่อดูว่าวัตถุใช้เวลาทำงานนานเท่าไรหรือต้องตอบสนองภายในกี่มิลลิวินาที มักใช้ในขั้นตอนการออกแบบระบบ โดยเฉพาะกับระบบที่ต้องเชื่อมต่อกับบริการภายนอก เช่น Payment Gateway ที่มีเงื่อนไขเรื่อง timeout</p>
+        </div>
+        <div class="timeline-item">
+          <h3>13. Composite Structure Diagram — โครงสร้างภายในของระบบตะกร้าสินค้า (Shopping Cart Structure)</h3>
+          <p>แสดงโครงสร้างและการทำงานร่วมกันภายในคลาสหรือคอมโพเนนต์หนึ่ง ๆ โดยเจาะลึกไปที่จุดเชื่อมต่อภายนอก (Ports) และชิ้นส่วนภายในที่ประกอบกันขึ้นมา ใช้ในขั้นตอนการออกแบบเชิงลึก (Detailed Design Phase) เพื่ออธิบายสถาปัตยกรรมภายในของโมดูลที่มีความซับซ้อนสูง</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="btn-row">
+        <a href="files/Homework_6.md" download class="btn btn-teal btn-sm">Download ไฟล์งาน</a>
+        <a href="portfolio.html" class="btn btn-outline btn-sm">กลับไปหน้า Portfolio</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-row">
+    <span>© 2569 รัฐภูมิ สุทธยาคม — จัดทำเพื่อการศึกษา</span>
+    <span><a href="contact.html">ติดต่อฉัน</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
